@@ -1,1 +1,1 @@
-Tämä on DevOps kurssin harjoitusta varten tehty repositorio
+Tämä on DevOps kurssin harjoitusta varten tehty repositorio Niko kola
